@@ -17,5 +17,6 @@ Public plugin pages found in search (no sign-in needed to view):
 | Smoothing Wall Speed Along Z | https://cloud.orcaslicer.com/p/53241bc4e0fe | Process setting plugin. |
 | LayerCostScript | https://cloud.orcaslicer.com/p/57b706ee3693 | Slicing pipeline. |
 | Printer Power | https://cloud.orcaslicer.com/p/173497de00b4 | Shows Klipper printer power state. |
+| Texture Wrap | https://cloud.orcaslicer.com/p/4a087a0d7b11 | Adds printable texture to a model side, inside OrcaSlicer. Description from the page metadata; full page needs sign-in. |
 
 Check each plugin's publisher and permissions before subscribing.
